@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449140978067",
+    "project_id": "role-base-manager-app",
+    "storage_bucket": "role-base-manager-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449140978067:android:069acd42ffa1eb550b3866",
+        "android_client_info": {
+          "package_name": "com.example.role_base_manager_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhM3hqtV6M_CC9cK_eEk2g7qbBx_6h0n8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
